@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 import test_sftrace as fixtures
 small = fixtures.module
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'skills/rspack-binding-optimize/scripts'))
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'skills/rspack-binding-perf/scripts'))
 import sftrace_index as disk
 
 

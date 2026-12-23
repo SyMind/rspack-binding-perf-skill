@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 import polars as pl
 
-script = Path(__file__).resolve().parents[1] / 'skills/rspack-binding-optimize/scripts/sftrace_summary.py'
+script = Path(__file__).resolve().parents[1] / 'skills/rspack-binding-perf/scripts/sftrace_summary.py'
 spec = importlib.util.spec_from_file_location('sftrace_summary', script)
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)

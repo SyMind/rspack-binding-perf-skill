@@ -6,10 +6,10 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
-import { cleanEnvironment, compare, validateIteration, snapshotArtifacts, validateConfirmation } from '../skills/rspack-binding-optimize/scripts/lib.mjs';
+import { cleanEnvironment, compare, validateIteration, snapshotArtifacts, validateConfirmation } from '../skills/rspack-binding-perf/scripts/lib.mjs';
 const exec = promisify(execFile);
-const cli = fileURLToPath(new URL('../skills/rspack-binding-optimize/scripts/cli.mjs',import.meta.url));
-const worker = fileURLToPath(new URL('../skills/rspack-binding-optimize/scripts/bench-worker.mjs',import.meta.url));
+const cli = fileURLToPath(new URL('../skills/rspack-binding-perf/scripts/cli.mjs',import.meta.url));
+const worker = fileURLToPath(new URL('../skills/rspack-binding-perf/scripts/bench-worker.mjs',import.meta.url));
 const run = (...args) => exec(process.execPath,[cli,...args]);
 const json = async path => JSON.parse(await readFile(path,'utf8'));
 async function temp(t) { const dir = await mkdtemp(join(tmpdir(),'rspack-binding-perf-test-')); t.after(() => rm(dir,{recursive:true,force:true})); return dir; }

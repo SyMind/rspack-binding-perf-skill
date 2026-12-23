@@ -1,5 +1,5 @@
 ---
-name: rspack-binding-optimize
+name: rspack-binding-perf
 description: 用 sftrace 定位并排序 Rspack binding API 热点，提取独立基准迭代优化，验证真实项目并回退无法稳定复现收益的改动。
 ---
 

@@ -6,7 +6,7 @@ import tempfile
 import threading
 from pathlib import Path
 import duckdb
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'skills/rspack-binding-optimize/scripts'))
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'skills/rspack-binding-perf/scripts'))
 import sftrace_index as trace
 
 p=argparse.ArgumentParser(description=__doc__)
